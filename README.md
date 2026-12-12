@@ -107,7 +107,7 @@ Open Chrome and log into **Naukri**, **LinkedIn**, and **Indeed** once so your s
    .\.venv\Scripts\Activate.ps1
    python scripts/telegram_bridge.py
    ```
-   > **Important:** Run `telegram_bridge.py` from **inside Antigravity's terminal** so `ANTIGRAVITY_LS_ADDRESS` and `ANTIGRAVITY_CSRF_TOKEN` are available to launch new agent sessions.
+   > **Important:** Run `telegram_bridge.py` from **inside Antigravity's terminal** so `ANTIGRAVITY_LS_ADDRESS` and `ANTIGRAVITY_CSRF_TOKEN` are available to launch new agent sessions. Your computer must also stay awake with Antigravity open while the bridge is listening (on Windows, set Power & Sleep -> *"When plugged in, put my device to sleep after"* to **Never** if you want to trigger runs while away from your desk).
 3. Send commands to your bot from Telegram:
 
 | Command | Description |
