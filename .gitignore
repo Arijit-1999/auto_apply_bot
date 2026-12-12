@@ -1,0 +1,28 @@
+# Secrets & environment
+.env
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Browser session & runtime flags
+chrome_profile/
+STOP_FLAG
+
+# Personal candidate data & application logs (keep *.example.* templates)
+data/profile.json
+data/master_profile_memory.md
+data/resume.pdf
+data/resume.tex
+data/applied_jobs.csv
+
+# Scratch / temporary files
+scratch/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/

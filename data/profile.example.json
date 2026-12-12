@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "full_name": "Your Name",
+    "email": "you@example.com",
+    "phone": "+91 9876543210",
+    "linkedin_url": "https://www.linkedin.com/in/your-profile",
+    "current_company": "Your Current Company",
+    "current_title": "Software Engineer",
+    "total_experience_years": 3.5,
+    "resume_path": "data/resume.pdf"
+  },
+  "job_preferences": {
+    "target_roles": [
+      "Python Developer",
+      "Backend Engineer",
+      "GenAI Engineer"
+    ],
+    "preferred_locations": [
+      "Bangalore",
+      "Hyderabad",
+      "Pune",
+      "Remote"
+    ],
+    "work_mode": ["Remote", "Hybrid", "Onsite"],
+    "current_ctc_lpa": "8.0",
+    "expected_ctc_lpa": "14.0",
+    "notice_period_days": "60",
+    "willing_to_relocate": true
+  },
+  "automation_limits": {
+    "per_session_max_applied": 10,
+    "max_jobs_to_inspect_per_session": 25,
+    "per_platform_max": {
+      "naukri": 5,
+      "linkedin": 3,
+      "indeed": 2
+    },
+    "min_match_score_percent": 70,
+    "skip_external_account_walls": true
+  }
+}
